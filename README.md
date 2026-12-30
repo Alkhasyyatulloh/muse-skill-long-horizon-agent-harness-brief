@@ -1,4 +1,6 @@
 # Long Horizon Agent Harness Brief Skill for Muse AI
+![Animated demo](demo.gif)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A long horizon agent harness brief skill for Muse AI that designs a long-horizon agent harness with sandboxes, memory, tools, subagents, and checkpoints.
 
